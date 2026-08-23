@@ -47,15 +47,19 @@ dynamically changes its behavior to match the native application opening it:
 
 ### 🖥️ Desktop View
 
+
+
+
 |                             Polyglot Studio Workbench                              |                             Binary & Payload Inspector                             |
 |:----------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|
-| <img src="https://i.imgur.com/3j7AVJV.png" width="100%" alt="Desktop Workbench" /> | <img src="https://i.imgur.com/kEo2FX3.png" width="100%" alt="Desktop Inspector" /> |
+| <img src="https://github.com/user-attachments/assets/76db6c11-83b5-4fb9-8dd7-e5e2370b207c" width="100%" alt="Desktop Workbench" /> | <img src="https://github.com/user-attachments/assets/de878363-0153-4009-8c57-16c955ddb943" width="100%" alt="Desktop Inspector" /> |
 
 ### 📱 Mobile View
 
+
 |                              Mobile Studio Workbench                              |                              Mobile Binary Inspector                              |
 |:---------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------:|
-| <img src="https://i.imgur.com/uAHSfg1.png" height="420" alt="Mobile Workbench" /> | <img src="https://i.imgur.com/4VHaf2m.png" height="420" alt="Mobile Inspector" /> |
+| <img src="https://github.com/user-attachments/assets/d0080221-ce43-46d9-a1f1-c4a3fcdfeaec" height="420" alt="Mobile Workbench" /> | <img src="https://github.com/user-attachments/assets/bfa8e63d-e3fa-4f5d-9aa1-0ab12035647a" height="420" alt="Mobile Inspector" /> |
 
 ---
 
