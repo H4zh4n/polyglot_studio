@@ -17,7 +17,7 @@
 
 ---
 
-## 🦎 What is Polyglot Studio?
+## What is Polyglot Studio?
 
 **Polyglot Studio** is a cross-platform desktop, mobile, and web application that synthesizes **true
 multi-format media polyglots** in memory.
@@ -43,9 +43,9 @@ dynamically changes its behavior to match the native application opening it:
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
-### 🖥️ Desktop View
+### Desktop View
 
 
 
@@ -54,7 +54,7 @@ dynamically changes its behavior to match the native application opening it:
 |:----------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------:|
 | <img src="https://github.com/user-attachments/assets/76db6c11-83b5-4fb9-8dd7-e5e2370b207c" width="100%" alt="Desktop Workbench" /> | <img src="https://github.com/user-attachments/assets/de878363-0153-4009-8c57-16c955ddb943" width="100%" alt="Desktop Inspector" /> |
 
-### 📱 Mobile View
+### Mobile View
 
 
 |                              Mobile Studio Workbench                              |                              Mobile Binary Inspector                              |
@@ -63,9 +63,9 @@ dynamically changes its behavior to match the native application opening it:
 
 ---
 
-## ✨ Features
+## Features
 
-### ⚡ 1. Polyglot Studio (Workbench & Generator)
+### 1. Polyglot Studio (Workbench & Generator)
 
 - **Zero External CLI Dependencies**: Replaces `imagemagick`, `mp4edit`, `zip`, `unzip`, and `cat`
   with pure in-memory Dart byte manipulation.
@@ -85,7 +85,7 @@ dynamically changes its behavior to match the native application opening it:
 - **Chameleon Format Simulator**: Interactive chip switcher showing how the file manifests across
   native applications.
 
-### 🔍 2. Binary Header & Payload Inspector
+### 2. Binary Header & Payload Inspector
 
 - **Drag-and-Drop File Inspection**: Drop any existing polyglot or binary file to analyze its
   internal layout.
@@ -98,7 +98,7 @@ dynamically changes its behavior to match the native application opening it:
 
 ---
 
-## 🎯 Supported Formats
+## Supported Formats
 
 | Extension                       | Behavior When Opened       | Technical Mechanism                                                                              |
 |:--------------------------------|:---------------------------|:-------------------------------------------------------------------------------------------------|
@@ -113,7 +113,7 @@ dynamically changes its behavior to match the native application opening it:
 
 ---
 
-## 📐 Binary Architecture
+## Binary Architecture
 
 ```
 Byte Offset:
@@ -139,19 +139,19 @@ Byte Offset:
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-### 📦 Download Pre-Built Binaries (Recommended)
+### Download Pre-Built Binaries (Recommended)
 
 If you simply want to use Polyglot Studio without setting up Flutter or Dart from source, download pre-compiled executables directly from the **[GitHub Releases](https://github.com/H4zh4n/polyglot_studio/releases)** page:
 
-* 🪟 **Windows Desktop**: Download `PolyglotStudio_vx.x.x_windows.zip` (extract anywhere and run `PolyglotStudio.exe`).
-* 📱 **Android**: Download `PolyglotStudio_vx.x.x_android.apk` (install directly on Android 5.0+ devices or emulators).
-* 💻 **CLI Tool**: Download the pre-compiled `beheader` native binary for headless / automated scripting.
+* **Windows Desktop**: Download `PolyglotStudio_vx.x.x_windows.zip` (extract anywhere and run `PolyglotStudio.exe`).
+* **Android**: Download `PolyglotStudio_vx.x.x_android.apk` (install directly on Android 5.0+ devices or emulators).
+* **CLI Tool**: Download the pre-compiled `beheader` native binary for headless / automated scripting.
 
 ---
 
-### 🛠️ Building & Running from Source
+### Building & Running from Source
 
 #### Prerequisites
 
@@ -191,7 +191,7 @@ If you simply want to use Polyglot Studio without setting up Flutter or Dart fro
 
 ---
 
-## 💻 Headless CLI Generator (Pure Dart)
+## Headless CLI Generator (Pure Dart)
 
 Polyglot Studio includes a dedicated headless command-line generator powered by [
 `packages/polyglot_core`](packages/polyglot_core). It is 100% pure Dart with zero Flutter or
@@ -250,7 +250,7 @@ Run the compiled executable directly:
 
 ---
 
-## 🧪 Testing & Verification
+## Testing & Verification
 
 Polyglot Studio includes automated test suites covering widget rendering, mobile responsiveness, and
 binary engine operations:
@@ -266,7 +266,7 @@ dart test
 
 ---
 
-## 📱 Platform Support
+## Platform Support
 
 | Platform    | Target Status | Features                                                              |
 |:------------|:-------------:|:----------------------------------------------------------------------|
@@ -279,7 +279,7 @@ dart test
 
 ---
 
-## 🙏 Acknowledgements & Credits
+## Acknowledgements & Credits
 
 The core binary polyglot synthesis concepts, atom arrangements, and techniques in this project are
 based on the original **[beheader](https://github.com/p2r3/beheader)** tool by **[p2r3](https://github.com/p2r3)**.
